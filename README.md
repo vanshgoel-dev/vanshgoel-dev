@@ -10,8 +10,8 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=van456-dot&style=flat-square&color=06b6d4&label=views" />
-<a href="https://vanshgoel-pi.vercel.app"><img src="https://img.shields.io/badge/portfolio-pi.vercel.app-ec4899?style=flat-square&labelColor=0d1117" /></a>
+<img src="https://komarev.com/ghpvc/?username=vanshgoel-dev&style=flat-square&color=06b6d4&label=views" />
+<a href="https://vanshgoel.cv"><img src="https://img.shields.io/badge/portfolio-vanshgoel.cv-ec4899?style=flat-square&labelColor=0d1117" /></a>
 
 </div>
 
@@ -156,16 +156,26 @@ const developer = {
 
 <br/>
 
-## GitHub Stats
-<div align="center">
-  
-<a href="https://www.github.com/van456-dot" target='_blank' rel='noreferrer' className='border border-[#915EFF] rounded-lg p-3 sm:p-4 hover:border-[#4ade80] transition duration-300 hover:shadow-[0_0_20px_rgba(145,94,255,0.3)]'>
-  
-<img src="https://streak-stats.demolab.com?user=van456-dot&theme=dark&hide_border=true" alt="GitHub Streak" className='w-full h-auto' />
-  
-</a>
+## Stats
 
-</div>
+<table>
+  <tr>
+    <th align="center">LEETCODE</th>
+    <th align="center">GITHUB</th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://leetcode.com/xPvJ29ylQJ" target="_blank" rel="noreferrer">
+        <img src="https://www.readmecodegen.com/api/leetcode-stats?username=xPvJ29ylQJ&amp;theme=github_dark&amp;reputation=false" alt="LeetCode Stats" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.github.com/vanshgoel-dev" target="_blank" rel="noreferrer">
+        <img src="https://streak-stats.demolab.com?user=vanshgoel-dev&amp;theme=dark&amp;hide_border=true" alt="GitHub Streak" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -178,7 +188,7 @@ const developer = {
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://van456-dot.github.io/climateApp">
+      <a href="https://vanshgoel-dev.github.io/climateApp">
       <img src="https://github.com/user-attachments/assets/b73d8da1-fefe-4cbc-aa26-15ee7de4a06f" width="80%" alt="ClimateApp" />
       </a>
     </td>
@@ -186,22 +196,28 @@ const developer = {
 </table>
 
 <div align="center">
-  <a href="https://github.com/van456-dot/Blue_Harvesters"><img src="https://img.shields.io/badge/JalVrishti-8B5CF6?style=flat-square&logo=github&logoColor=white" /></a>
-  <a href="https://github.com/van456-dot/climateApp"><img src="https://img.shields.io/badge/ClimateApp-f59e0b?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/vanshgoel-dev/Blue_Harvesters"><img src="https://img.shields.io/badge/JalVrishti-8B5CF6?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/vanshgoel-dev/climateApp"><img src="https://img.shields.io/badge/ClimateApp-f59e0b?style=flat-square&logo=github&logoColor=white" /></a>
 </div>
 
 <br/>
 
 ## Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=van456-dot&bg_color=0d1117&color=8B5CF6&line=06b6d4&point=8B5CF6&area=true&area_color=8B5CF6&hide_border=true" />
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vanshgoel-dev&bg_color=0d1117&color=8B5CF6&line=06b6d4&point=8B5CF6&area=true&area_color=8B5CF6&hide_border=true" />
+
+## 🐍Snake Eating My Contributions
+
+<a target="_blank" rel="noopener noreferrer nofollow" href="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" style="max-width: 100%;"></a>
+
+<br/>
 
 ## Connect
 
 <div align="center">
   
-[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://vanshgoel-pi.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vansh-goel-743329307)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://vanshgoel.cv/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vanshgoel-dev)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/xPvJ29ylQJ/)
 </div>
 
