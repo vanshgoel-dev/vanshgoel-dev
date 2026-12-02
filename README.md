@@ -165,8 +165,8 @@ const developer = {
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://leetcode.com/xPvJ29ylQJ" target="_blank" rel="noreferrer">
-        <img src="https://www.readmecodegen.com/api/leetcode-stats?username=xPvJ29ylQJ&amp;theme=github_dark&amp;reputation=false" alt="LeetCode Stats" width="100%" />
+      <a href="https://leetcode.com/vanshgoel-dev" target="_blank" rel="noreferrer">
+        <img src="https://www.readmecodegen.com/api/leetcode-stats?username=vanshgoel-dev&amp;theme=github_dark&amp;reputation=false" alt="LeetCode Stats" width="100%" />
       </a>
     </td>
     <td align="center" width="50%">
@@ -218,7 +218,7 @@ const developer = {
   
 [![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://vanshgoel.cv/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vanshgoel-dev)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/xPvJ29ylQJ/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/vanshgoel-dev/)
 </div>
 
 <br/>
