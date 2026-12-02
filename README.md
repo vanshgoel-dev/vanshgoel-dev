@@ -166,7 +166,7 @@ const developer = {
   <tr>
     <td align="center" width="50%">
       <a href="https://leetcode.com/vanshgoel-dev" target="_blank" rel="noreferrer">
-        <img src="https://www.readmecodegen.com/api/leetcode-stats?username=vanshgoel-dev&amp;theme=github_dark&amp;reputation=false" alt="LeetCode Stats" width="100%" />
+        <img src="https://leetcode-stats-fast.vercel.app/?username=vanshgoel-dev&site=us&theme=dark" alt="LeetCode Stats" width="100%" />
       </a>
     </td>
     <td align="center" width="50%">
